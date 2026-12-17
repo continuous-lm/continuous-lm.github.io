@@ -86,7 +86,7 @@
       event.preventDefault();
       history.pushState(null, '', link.hash);
       closeContents();
-      const heading = section.querySelector('h1, h2, h3');
+      const heading = section.querySelector('h1, h2, h3') || section;
       heading.setAttribute('tabindex', '-1');
       heading.focus({preventScroll: true});
       section.scrollIntoView({behavior: reducedMotion.matches ? 'instant' : 'smooth'});
